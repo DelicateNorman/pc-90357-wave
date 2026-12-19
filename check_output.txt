@@ -1,0 +1,17 @@
+$ python -I -B submission/algebra.py
+limit pencil, both tail cancellations and split: exact
+weighted free identities: exact
+sign of the Jordan splitting and modulus coefficient: exact
+first order chain and compressed discriminant: exact
+both inverse edge constants exact
+
+$ python -I -B submission/pairings.py
+pairings 36 digits 16 cells; worst scaled residual 3.21074e-22
+pairings 64 digits 16 cells; worst scaled residual 1.843979e-49
+
+$ python -I -B submission/shoot.py
+0.6 27 [0.03907177 0.62067517] error 7.371610433182241e-09 window 1.8318679906315083e-09 control 0.1497899779376382
+1.5 11 [0.21906236 0.3682638 ] error 3.1986878146206266e-09 window 1.1968204205459188e-08 control 0.28291168738134653
+3 7 [0.67163649 0.33498994] error 1.0577424158775273e-08 window 4.425444233291387e-09 control 0.6311826544572574
+7 7 [2.00000388 0.33333389] error 3.723856556447913e-08 window 5.1917510290877544e-09 control 1.9998841717569096
+13 7 [4.         0.33333333] error 1.7538771990288637e-07 window 8.484375557671342e-08 control 4.000000000044278
